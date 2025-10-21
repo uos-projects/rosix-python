@@ -23,7 +23,6 @@ from .core import (
     ROSIX_INVALID_PARAM,
     ROSIX_OUT_OF_MEMORY,
     ROSIX_NOT_SUPPORTED,
-    
     # Access modes
     ROSIX_READ_ONLY,
     ROSIX_WRITE_ONLY,
@@ -31,13 +30,11 @@ from .core import (
     ROSIX_APPEND,
     ROSIX_CREATE,
     ROSIX_EXCLUSIVE,
-    
     # Event types
     ROSIX_EVENT_UPDATE,
     ROSIX_EVENT_DELETE,
     ROSIX_EVENT_ERROR,
     ROSIX_EVENT_STATE_CHANGE,
-    
     # Core functions
     open as rosix_open,
     close as rosix_close,
@@ -53,7 +50,6 @@ from .core import (
     get_last_error,
     strerror,
     is_valid_handle,
-    
     # Data structures
     ResourceDescriptor,
     ResourceHandle,
@@ -72,10 +68,9 @@ __all__ = [
     "__version__",
     "__author__",
     "__email__",
-    
     # Result codes
     "ROSIX_SUCCESS",
-    "ROSIX_ERROR", 
+    "ROSIX_ERROR",
     "ROSIX_INVALID_HANDLE",
     "ROSIX_PERMISSION_DENIED",
     "ROSIX_NOT_FOUND",
@@ -84,21 +79,18 @@ __all__ = [
     "ROSIX_INVALID_PARAM",
     "ROSIX_OUT_OF_MEMORY",
     "ROSIX_NOT_SUPPORTED",
-    
     # Access modes
     "ROSIX_READ_ONLY",
-    "ROSIX_WRITE_ONLY", 
+    "ROSIX_WRITE_ONLY",
     "ROSIX_READ_WRITE",
     "ROSIX_APPEND",
     "ROSIX_CREATE",
     "ROSIX_EXCLUSIVE",
-    
     # Event types
     "ROSIX_EVENT_UPDATE",
     "ROSIX_EVENT_DELETE",
     "ROSIX_EVENT_ERROR",
     "ROSIX_EVENT_STATE_CHANGE",
-    
     # Core functions
     "rosix_open",
     "rosix_close",
@@ -114,15 +106,13 @@ __all__ = [
     "get_last_error",
     "strerror",
     "is_valid_handle",
-    
     # Data structures
     "ResourceDescriptor",
     "ResourceHandle",
     "ROSIX_Result",
-    
     # Modules
     "ai",
-    "resource", 
+    "resource",
     "rule",
     "stream",
     "workflow",

@@ -18,27 +18,22 @@ __all__ = [
     "rosix_get_spatial_history",
     "rosix_calculate_distance",
     "rosix_is_adjacent",
-    
     # Temporal context
-    "TemporalContext", 
+    "TemporalContext",
     "rosix_update_temporal",
     "rosix_get_temporal_history",
-    
     # Semantic profile
     "SemanticProfile",
     "rosix_update_semantic",
-    
     # Resource reference
     "ResourceRef",
     "rosix_resolve",
     "rosix_free_resource_ref",
-    
     # Topology and queries
     "rosix_query_topology",
     "rosix_query_spatial_range",
     "rosix_query_by_type",
     "rosix_query_by_capability",
-    
     # Snapshots
     "rosix_create_snapshot",
     "rosix_restore_snapshot",

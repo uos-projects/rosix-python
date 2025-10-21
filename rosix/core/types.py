@@ -4,7 +4,7 @@ ROSIX Core Types
 This module defines the core data types and structures used in ROSIX.
 """
 
-from typing import Any, Callable, Optional, Union
+from typing import Any, Callable, Optional
 from dataclasses import dataclass
 from enum import IntEnum
 import time
@@ -12,6 +12,7 @@ import time
 
 class ROSIX_Result(IntEnum):
     """ROSIX result codes."""
+
     SUCCESS = 0
     ERROR = -1
     INVALID_HANDLE = -2
@@ -32,11 +33,12 @@ ROSIX_Callback = Callable[[ResourceHandle, str, Any], None]
 @dataclass
 class ResourceDescriptor:
     """Resource descriptor containing metadata about a resource."""
+
     uri: str
     type: str
     name: str
     metadata: str = ""
-    
+
     def __post_init__(self):
         """Validate the resource descriptor after initialization."""
         if not self.uri:
@@ -50,6 +52,7 @@ class ResourceDescriptor:
 @dataclass
 class ResourceContext:
     """Internal resource context for tracking resource state."""
+
     handle: ResourceHandle
     uri: str
     mode: str
@@ -59,7 +62,7 @@ class ResourceContext:
     callbacks: dict[str, list[ROSIX_Callback]]
     attributes: dict[str, str]
     is_open: bool = True
-    
+
     def __post_init__(self):
         """Initialize the resource context."""
         self.created_at = time.time()
